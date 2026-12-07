@@ -57,24 +57,24 @@ export const siteConfig = {
   },
   openingHours: [
     {
-      label: "Monday 10:00 AM to 5:00 PM",
-      schema: "Mo 10:00-17:00",
+      label: "Monday 10:00 AM to 8:00 PM",
+      schema: "Mo 10:00-20:00",
     },
     {
-      label: "Thursday 10:00 AM to 5:00 PM",
-      schema: "Th 10:00-17:00",
+      label: "Thursday 10:00 AM to 8:00 PM",
+      schema: "Th 10:00-20:00",
     },
     {
-      label: "Friday 10:00 AM to 5:00 PM",
-      schema: "Fr 10:00-17:00",
+      label: "Friday 10:00 AM to 8:00 PM",
+      schema: "Fr 10:00-20:00",
     },
     {
-      label: "Saturday 10:00 AM to 5:00 PM",
-      schema: "Sa 10:00-17:00",
+      label: "Saturday 10:00 AM to 8:00 PM",
+      schema: "Sa 10:00-20:00",
     },
     {
-      label: "Sunday 10:00 AM to 5:00 PM",
-      schema: "Su 10:00-17:00",
+      label: "Sunday 10:00 AM to 8:00 PM",
+      schema: "Su 10:00-20:00",
     },
   ] satisfies BusinessHours[],
   /** Aggregate rating as shown on the Google Business Profile listing. */

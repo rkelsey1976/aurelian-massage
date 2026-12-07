@@ -301,8 +301,8 @@ export default function AboutPage() {
         </h2>
         <p className="mx-auto mt-5 max-w-md text-base leading-7 text-neutral-mid">
           New to Aurelian Massage? Use code{" "}
-          <span className="font-semibold text-gold-accent">AURELIAN50</span> for 50% off
-          your first session, available from September to January. One use per customer.
+          <span className="font-semibold text-gold-accent">NEW25</span> for 25% off
+          your first session. One use per customer.
         </p>
         <Link
           href={siteConfig.bookingUrl}

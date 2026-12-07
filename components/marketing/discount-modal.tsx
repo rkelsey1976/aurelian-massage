@@ -64,18 +64,21 @@ const OFFERS: Offer[] = [
     },
   },
   {
-    id: "aurelian50",
-    code: "AURELIAN50",
-    startsAt: new Date("2026-09-01T00:00:00+01:00").getTime(),
-    expiresAt: new Date("2027-02-01T00:00:00+00:00").getTime(),
-    eyebrow: "New clients · Sept–Jan",
-    headline: "Enjoy 50% off your first massage at Aurelian Massage.",
+    // Replaced AURELIAN50 (50% off, Sept–Jan) on 2026-12-07 at Ross's request.
+    // New id so visitors who dismissed the old offer see this one.
+    id: "new25",
+    code: "NEW25",
+    startsAt: new Date("2026-12-01T00:00:00+00:00").getTime(),
+    // No end date set — add one here when Ross retires the code.
+    expiresAt: Number.POSITIVE_INFINITY,
+    eyebrow: "New clients",
+    headline: "Enjoy 25% off your first massage at Aurelian Massage.",
     body: (
       <>
-        Discover Aurelian Massage and experience high-quality, affordable massage
-        in Bath. Available to new clients only from September through January. Use
-        code <span className="font-semibold text-gold-champagne">AURELIAN50</span>{" "}
-        at checkout.
+        Discover Aurelian Massage and experience high-quality, affordable massage in Bath.
+        Available to new clients only. Use code{" "}
+        <span className="font-semibold text-gold-champagne">NEW25</span> at
+        checkout.
       </>
     ),
     ctaLabel: "Book your first treatment",
