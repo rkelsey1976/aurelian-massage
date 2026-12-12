@@ -157,7 +157,7 @@ export function Footer() {
             </Link>
           </p>
           <p className="text-center text-xs text-neutral-mid/90">
-            Website designed &amp; built by{" "}
+            Website by{" "}
             <a
               href="https://seo-kings.co.uk/web-design/small-business/bath/"
               target="_blank"
